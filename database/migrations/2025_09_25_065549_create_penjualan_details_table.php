@@ -13,6 +13,10 @@ return new class extends Migration
     {
         Schema::create('penjualan_details', function (Blueprint $table) {
             $table->id();
+            $table->unsignedBigInteger('penjualan_id');
+            $table->unsignedBigInteger('barang_id');
+            $table->decimal('harga', 10, 2);
+            $table->integer('jumlah');
             $table->timestamps();
         });
     }

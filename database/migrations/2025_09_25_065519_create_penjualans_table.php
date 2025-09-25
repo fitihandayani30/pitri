@@ -13,6 +13,8 @@ return new class extends Migration
     {
         Schema::create('penjualans', function (Blueprint $table) {
             $table->id();
+            $table->unsignedBigInteger('pelanggan_id');
+            $table->string('keterangan');
             $table->timestamps();
         });
     }

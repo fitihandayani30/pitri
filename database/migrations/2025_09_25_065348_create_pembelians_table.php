@@ -13,6 +13,9 @@ return new class extends Migration
     {
         Schema::create('pembelians', function (Blueprint $table) {
             $table->id();
+            $table->unsignedBigInteger('barang_id');
+            $table->string('nama_pemasok');
+            $table->integer('jumlah');
             $table->timestamps();
         });
     }
